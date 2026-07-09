@@ -1,0 +1,2 @@
+Esta disenno de pagina esta enfocado para un comercio de venta online a consumidor final. Tiene dos canales de contacto y venta, uno es por medio de esta pagina y otro por whatsapp.
+El comercio no es fisico. Por eso el incapie en los enlaces de whatsapp bien distribuidos y la parte de contacto en el navegador. Era importante tambien agregar al navegador sobre nosotros asi poder lograr ganar confianza del cliente potencial, asimismo el footer que aunque no haya venta comercial en un lugar fisico, si se puede hacer reclamos o responder inquietides en una oficina.

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="carrito.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="top-header">
+            <h6>Envios (Sin cargo) AMBA!!! Contáctate por WhatsApp al 1160274606</h6>
+            <div class="logo-wh">
+                <a href="https://wa.me/5491160274606" target="_blank">
+                    <img src="img/whatsapp.png" alt="Logo de whatsapp" width="25" height="25">
+                </a>
+            </div>
+        </div>
+
+
+        <div class="header_real">
+
+
+            <div class="logotipo">
+                <img src="img/luganotecblanconuevo.png" alt="Logotipo">
+            </div>
+
+            <div class="buscador">
+                <input type="text" placeholder="Buscar productos...">
+                <button>🔍</button>
+            </div>
+
+            <div>
+                <a href="carrito.html" id="carrito-link">
+                    🛒
+                    <span id="contador-carrito">0</span>
+                </a>
+            </div>
+
+            <div class="btn-whatsap">
+                <a href="https://wa.me/5491160274606" target="_blank">
+                    <img src="img/whatsapp.png" alt="Logo de whatsapp" width="50" height="50">
+                </a>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="formulario.html">Contacto</a></li>
+                <li><a href="nosotros.html">Sobre Nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <h1>Mi Carrito</h1>
+        <a href="productos.html">← Seguir comprando</a>
+
+        <section id="lista-carrito">
+
+        </section>
+
+        <h2 id="total">Total: $0</h2>
+
+        <button id="vaciar-carrito">
+            Vaciar carrito
+        </button>
+
+    </main>
+
+    <script src="carrito.js"></script>
+
+</body>
+
+
+</html>

@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    font-family: sans-serif;
+    
+}
+
+
+.container {
+    max-width: 100%;
+    margin: 0;
+}
+
+div.logotipo {
+    width: 150px;
+}
+
+div.logotipo img {
+    width: 100%;
+    height: auto;
+}
+
+.top-header p {
+    margin: 0;
+}
+
+.top-header {
+    display: flex;
+    width: 100%;
+    height: auto;
+    color: black;
+    justify-content: center;
+    display: flex;
+    font-size: 15px;
+    font-weight: lighter;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    gap: 10px;
+    align-items: center;
+    border: 1px solid #F1F1F1;
+}
+
+
+
+.header_real {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 200px;
+    margin: 10px;
+}
+
+div.btn-whatsapp-flotante {
+    display: flex;
+    justify-content: flex-end;
+    position: fixed;
+    top: 60px;
+    right: 15px;
+    z-index: 100;
+}
+
+
+
+.buscador {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 600px;
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 6px 12px;
+    background-color: #fff;
+
+}
+
+.buscador input {
+
+    border: none;
+    outline: none;
+    font-size: 14px;
+    width: 250px;
+    height: auto;
+
+
+}
+
+.buscador button {
+    height: auto;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    height: auto;
+    justify-content: center;
+    gap: 1px;
+    padding: 1px 0;
+    margin: 0;
+    border: 1px solid #F1F1F1;
+}
+
+nav ul li a {
+    height: auto;
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 15px 12px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+
+.formulario-section {
+    display: flex;
+    justify-content: center;
+}
+
+.formulario {
+    background-color: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+
+.formulario h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+
+.btn-enviar {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background-color: #00c2d1;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: #0097a7;
+}
+
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 20px;
+    }
+
+    .formulario {
+        padding: 20px;
+    }
+
+}
+.footer h6 {
+    color: black;
+    justify-content: left;
+    display: flex;
+    height: auto;
+    font-size: 12px;
+    background-color: rgb(230, 230, 230);
+    padding: 2px 5px;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
